@@ -20,6 +20,10 @@ TBA.
 
 TBA.
 
+### Commands
+
+TBA.
+
 ## FAQ
 
 ### Q: This is a question.
