@@ -16,13 +16,13 @@ TBA.
 
 TBA.
 
-### Vectors
+### [Vectors](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/wiki/Vectors)
 
 The following are various categories of vectors (as the official resource names are considered the types):
-- World Vectors
-- Entity Vectors
-- Item Vectors
-- Action Vectors
+- [World Vectors](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/wiki/Vectors#world-vectors)
+- [Entity Vectors](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/wiki/Vectors#entity-vectors)
+- [Item Vectors](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/wiki/Vectors#item-vectors)
+- [Action Vectors](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/wiki/Vectors#action-vectors)
 
 ### Commands
 
