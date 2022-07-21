@@ -6,9 +6,11 @@ There are four categories of vectors that can be utilized by the diseases the us
 
 World vectors are vectors that occur when a player interacts with the world in some way. The following are world vectors and how to use them.
 
-|     Type    | Parameter Type | Description |
-| ----------- | -------------- | ----------- |
-|             |                |             |
+|      Type     |                 Parameter Type                   | Description |
+| ------------- | ------------------------------------------------ | ----------- |
+| inwater_biome | [Biome](https://minecraft.fandom.com/wiki/Biome) |             |
+| lightning     |            _no parameters required_              | |
+| dim_enter     | [Dimension](https://minecraft.fandom.com/wiki/Dimension) | |
 
 ## Entity Vectors
 
