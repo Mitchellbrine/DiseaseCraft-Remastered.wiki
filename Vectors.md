@@ -53,4 +53,30 @@ Action vectors occur when utilizing items or being interacted with by entities (
 
 # Implementing Vectors Into Your Diseases
 
-TBA.
+When entering a vector in the disease JSON file for a specific disease, it should be formatted as such within the JsonArray of "vectors:"
+
+```java
+{  
+    "type":"", // REMEMBER to use a namespace (e.g., "diseasecraft:")  
+    "heap:"", // The parameter (if needed for the vector, leave blank if optional and not wanted)  
+    "weight":2 // The chance of contracting the illness every time the vector fires [stored with the base disease, not with the vector]  
+}  
+```
+
+Here is an annotated example from the base mod code:
+
+```java
+"vectors": [
+	{ 
+		"type":"diseasecraft:entity_aabb", // This is an entity vector, notice the use of the namespace "diseasecraft:", which is used for all base mod vectors.
+		"heap":"minecraft:pig", // The parameter for this vector is an entity and we are using the resource name for a pig, but this can be used for other mod animals as well.
+		"weight":3 // There is a 3 percent chance every second you stand within 2m of a pig that you will contract this disease.
+	},
+	{ 
+		"type":"diseasecraft:entity_aabb", // Note how the type is able to be the same as a previous vector for even the same disease.
+		"heap":"minecraft:chicken", // This is because disease vectors are compared to each other both in their type and parameters.
+		"weight":1 // As stated above, the weight is stored with the disease (NOT the vector), so it plays no role in comparisons.
+	}
+]
+```
+
