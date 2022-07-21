@@ -4,21 +4,22 @@ There are four categories of vectors that can be utilized by the diseases the us
 
 ## World Vectors
 
-World vectors are vectors that occur when a player interacts with the world in some way. The following are world vectors and how to use them.
+World vectors are vectors that occur when a player interacts with the world passively (or is interacted with). The following are world vectors and how to use them.
 
 |      Type     |                 Parameter Type                   | Description |
 | ------------- | ------------------------------------------------ | ----------- |
-| inwater_biome | [Biome](https://minecraft.fandom.com/wiki/Biome) |             |
+| inwater_biome | [Biome](https://minecraft.fandom.com/wiki/Java_Edition_data_values#Biomes) |             |
 | lightning     |            _no parameters required_              | |
-| dim_enter     | [Dimension](https://minecraft.fandom.com/wiki/Dimension) | |
+| dim_enter     | [Dimension](https://minecraft.fandom.com/wiki/Java_Edition_data_values#Dimensions) | |
 
 ## Entity Vectors
 
 Entity vectors occur when a player interacts in some way with an entity (distance, interact, etc.). The following are entity vectors:
 
-|     Type    | Parameter Type | Description |
-| ----------- | -------------- | ----------- |
-|             |                |             |
+|     Type        | Parameter Type | Description |
+| --------------- | -------------- | ----------- |
+| entity_interact | [Entity](https://minecraft.fandom.com/wiki/Java_Edition_data_values#Entities) |             |
+| entity_aabb     | [Entity](https://minecraft.fandom.com/wiki/Java_Edition_data_values#Entities) |             |
 
 ## Item Vectors
 
@@ -26,7 +27,14 @@ Item vectors occur in the various life-cycle of item creation and use. Specific 
 
 |     Type    | Parameter Type | Description |
 | ----------- | -------------- | ----------- |
-|             |                |             |
+| equip_change_&lt;slot&gt; | [Item](https://minecraft.fandom.com/wiki/Java_Edition_data_values#Items) | Use [slot (resource tag)](https://minecraft.fandom.com/wiki/Player.dat_format#Attribute_Modifiers) for type name |
+| pickup_item | [Item](https://minecraft.fandom.com/wiki/Java_Edition_data_values#Items) | |
+| craft_item | [Item](https://minecraft.fandom.com/wiki/Java_Edition_data_values#Items) | |
+| smelt_item | [Item](https://minecraft.fandom.com/wiki/Java_Edition_data_values#Items) | |
+| brew_item  | [Item](https://minecraft.fandom.com/wiki/Java_Edition_data_values#Items) | |
+| use_item    | [Item](https://minecraft.fandom.com/wiki/Java_Edition_data_values#Items) |             |
+| destroy_item | [Item](https://minecraft.fandom.com/wiki/Java_Edition_data_values#Items) | |
+
 
 ## Action Vectors
 
@@ -34,7 +42,14 @@ Action vectors occur when utilizing items or being interacted with by entities (
 
 |     Type    | Parameter Type | Description |
 | ----------- | -------------- | ----------- |
-|             |                |             |
+| player_awaken | _no parameters required_ |             |
+| damage_&lt;damage_source&gt; | [Entity](https://minecraft.fandom.com/wiki/Java_Edition_data_values#Entities) _[optional, if damage_source is "mob"]_ | Use [damage source](https://nekoyue.github.io/ForgeJavaDocs-NG/javadoc/1.18.2/net/minecraft/world/damagesource/DamageSource.html#field-detail) for type |
+| shield_block | _no parameters required_ |             |
+| bonemeal_use | isHarvestable (boolean; true/false) _[optional]_ | |
+| fished | [Item](https://minecraft.fandom.com/wiki/Java_Edition_data_values#Items) _[optional]_ | |
+| sleep | [BedSleepingProblem](https://nekoyue.github.io/ForgeJavaDocs-NG/javadoc/1.18.2/net/minecraft/world/entity/player/Player.BedSleepingProblem.html#enum-constant-summary) _[optional]_ | |
+| break_block | [Block](https://minecraft.fandom.com/wiki/Java_Edition_data_values#Blocks) | | 
+| arrow_attempt | failShotIfInfected (boolean; true/false) _[optional]_ | |
 
 # Implementing Vectors Into Your Diseases
 
