@@ -70,7 +70,7 @@ Here is an annotated example from the base mod code:
 	{ 
 		"type":"diseasecraft:entity_aabb", // This is an entity vector, notice the use of the namespace "diseasecraft:", which is used for all base mod vectors.
 		"heap":"minecraft:pig", // The parameter for this vector is an entity and we are using the resource name for a pig, but this can be used for other mod animals as well.
-		"weight":3 // There is a 3 percent chance every second you stand within 2m of a pig that you will contract this disease.
+		"weight":3 // There is a 3% chance every second you stand within 2m of a pig that you will contract this disease.
 	},
 	{ 
 		"type":"diseasecraft:entity_aabb", // Note how the type is able to be the same as a previous vector for even the same disease.
