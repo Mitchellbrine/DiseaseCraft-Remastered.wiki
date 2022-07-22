@@ -4,13 +4,13 @@ To create a new disease, you will need to utilize the fulfill the following tags
 
 | Tag | Raw Type | Default | Description |
 | --- | -------- | ------- | ----------- |
-| `id` | String  | | |
-| `minDuration` | Integer/Long | | |
-| `maxDuration` | Integer/Long | | |
-| `duration` | Integer/Long | | `Deprecated: will not work if either max or min are used.` |
-| `baseImmunity` | Boolean | | |
-| `effects` | List<[Effect](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/wiki/Effects)> | | |
-| `vectors` | List<[Vector](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/wiki/Vectors)> | | |
+| `id` | String  | | The resource name of the disease, which will be used for infecting and learning diseases. |
+| `minDuration` | Integer/Long | | The minimum amount of time that the disease can affect the player. |
+| `maxDuration` | Integer/Long | | The maximum amount of time that the disease can affect the player. |
+| `duration` | Integer/Long | | `Deprecated: will not work if either max or min are used.` Sets both min and max at the same value. |
+| `baseImmunity` | Boolean | 'false' | Does immunity apply to the base of the disease or simply the variants. |
+| `effects` | List<[Effect](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/wiki/Effects)> | | An array of effects, written as String s, that can be found in the [DFX file](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/wiki/Effects) |
+| `vectors` | List<[Vector](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/wiki/Vectors)> | | An array of vectors, for more information visit the vectors page.|
 
 ## Annotated example from base mod:
 
