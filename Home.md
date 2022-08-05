@@ -12,7 +12,7 @@ Here at the DiseaseCraft wiki, you'll get more information about the different m
 
 TBA.
 
-### Effects
+### [Effects](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/wiki/Effects)
 
 - [Core Effects](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/wiki/Effects#core-effects)
 - [Creating Your Own Effects](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/wiki/Effects#creating-a-custom-effect)
