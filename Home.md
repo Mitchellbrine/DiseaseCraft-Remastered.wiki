@@ -27,7 +27,10 @@ The following are various categories of vectors (as the official resource names 
 ### [Commands](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/wiki/Commands)
 
 - [Infect](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/wiki/Commands#Infect)
-- [Immune](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/wiki/Commands#Immune)
+- [Immune](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/wiki/Commands#Immune)  
+        * [Blood_Cell_Count](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/wiki/Commands#blood_cell_count)  
+        * [Learn](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/wiki/Commands#learn)  
+        * [Clear](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/wiki/Commands#clear)  
 
 ## FAQ
 
