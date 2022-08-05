@@ -24,9 +24,10 @@ The following are various categories of vectors (as the official resource names 
 - [Item Vectors](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/wiki/Vectors#item-vectors)
 - [Action Vectors](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/wiki/Vectors#action-vectors)
 
-### Commands
+### [Commands](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/wiki/Commands)
 
-TBA.
+- [Infect](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/wiki/Commands#Infect)
+- [Immune](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/wiki/Commands#Immune)
 
 ## FAQ
 
