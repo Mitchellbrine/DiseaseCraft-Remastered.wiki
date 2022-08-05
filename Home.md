@@ -8,9 +8,7 @@ Here at the DiseaseCraft wiki, you'll get more information about the different m
 
 ## Information on Mod Mechanics
 
-### Diseases (in the base mod)
-
-TBA.
+### [Diseases](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/wiki/Diseases)
 
 ### [Effects](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/wiki/Effects)
 
