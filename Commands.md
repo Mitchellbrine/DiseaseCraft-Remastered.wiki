@@ -51,4 +51,4 @@ Clears active diseases and memory.
 
 | Argument | Type | Examples |
 | -------- | ---- | -------- |
-| `player` | [Player](https://minecraft.fandom.com/wiki/Player#Username) | `Dev` or `Mitchellbrine` |
+| `player` | [Player](https://minecraft.fandom.com/wiki/Player#Username) | `Dev` or `Mitchellbrine` _[optional]_ |
