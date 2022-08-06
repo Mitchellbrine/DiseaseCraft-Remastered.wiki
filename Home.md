@@ -1,5 +1,7 @@
 # Welcome to the DiseaseCraft wiki!
 
+![[DiseaseCraft Logo]](https://raw.githubusercontent.com/Mitchellbrine/DiseaseCraft-Remastered/main/dclogo.png)
+
 Here at the DiseaseCraft wiki, you'll get more information about the different mechanics, how-to's about creating your own diseases/effects, as well as changelogs for updates.
 
 ## Changelog
