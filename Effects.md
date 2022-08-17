@@ -1,5 +1,27 @@
 The basic component of this mod is how diseases affect the player and that is through their Effects. This core component creates different ways of altering the player. From status effects/potions to experience levels, effects can work a variety of ways on a player.
 
+# List of Vanilla Effects
+
+The following are vanilla effects that you can use (with the level at which they stop working).
+
+| Effect ID | Asymptomatic Level | Probability/Tick |
+| --------- | ------------------ | -------------------- |
+| cough | 80 | 0.05% |
+| sneeze | 75 | 0.05% |
+| jitters | 80 | 100% |
+| jumping | 100 | 0.25% |
+| fatigue | 100 | 5% |
+| hydrophobia | 80 | N/A |
+| paranoia | 50 | 0.25% |
+| sudden-death | 90 | 0.005% | 
+| creative-sudden-death | 90 | 0.005% |
+| seizure | 25 | 0.2% |
+| famished | 90 | 0.025% |
+| vomit | 75 | 0.05% |
+| out-of-breath | 50 | 0.025% |
+| decreased-apetite | 50 | 0.05% |
+| iron-poke | 100 | 0.005% |
+
 # Creating a custom effect
 
 To load a list of effects, create a file in the "dfx" folder: `assets/<namespace>/dfx/`  
@@ -37,3 +59,9 @@ The following are the tags you need for creating an effect:
 	]
 }
 ```
+
+# List of Basic Effects
+
+The "basic effects" are manipulatable mini-effects that you can use to create larger, more synthesized effects. These are used in vanilla disease effects and can be utilized in your own effects.
+
+**TBD.**
