@@ -8,7 +8,12 @@ World vectors are vectors that occur when a player interacts with the world pass
 
 |      Type     |                 Parameter Type                   | Description |
 | ------------- | ------------------------------------------------ | ----------- |
+| biome_temp_and_downfall | [Temperature/Downfall](https://minecraft.fandom.com/wiki/Biome#List_of_Overworld_climates) | ```Separate with ; if checking both values```
+| in_biome | [Biome](https://minecraft.fandom.com/wiki/Java_Edition_data_values#Biomes) |             |
 | inwater_biome | [Biome](https://minecraft.fandom.com/wiki/Java_Edition_data_values#Biomes) |             |
+| inwater_temp  | [Temperature](https://minecraft.fandom.com/wiki/Biome#List_of_Overworld_climates) | ```Make negative to test for < (less than) values.``` |
+| in_water      |            _no parameters required_              | |
+| is_wet        |            _no parameters required_              | |
 | lightning     |            _no parameters required_              | |
 | dim_enter     | [Dimension](https://minecraft.fandom.com/wiki/Java_Edition_data_values#Dimensions) | |
 
@@ -34,6 +39,7 @@ Item vectors occur in the various life-cycle of item creation and use. Specific 
 | brew_item  | [Item](https://minecraft.fandom.com/wiki/Java_Edition_data_values#Items) | |
 | use_item    | [Item](https://minecraft.fandom.com/wiki/Java_Edition_data_values#Items) |             |
 | destroy_item | [Item](https://minecraft.fandom.com/wiki/Java_Edition_data_values#Items) | |
+| item_break | [Item](https://minecraft.fandom.com/wiki/Java_Edition_data_values#Items) | |
 
 
 ## Action Vectors
