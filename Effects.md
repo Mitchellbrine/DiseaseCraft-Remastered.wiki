@@ -6,21 +6,23 @@ The following are vanilla effects that you can use (with the level at which they
 
 | Effect ID | Asymptomatic Level | Probability/Tick |
 | --------- | ------------------ | -------------------- |
+| bad-cough | 90 | 0.05% |
 | cough | 80 | 0.05% |
-| sneeze | 75 | 0.05% |
-| jitters | 80 | 100% |
-| jumping | 100 | 0.25% |
+| creative-sudden-death | 90 | 0.005% |
+| decreased-apetite | 50 | 0.05% |
+| develop-pneumonia | 70 | 0.005% |
+| famished | 90 | 0.025% |
 | fatigue | 100 | 5% |
 | hydrophobia | 80 | N/A |
-| paranoia | 50 | 0.25% |
-| sudden-death | 90 | 0.005% | 
-| creative-sudden-death | 90 | 0.005% |
-| seizure | 25 | 0.2% |
-| famished | 90 | 0.025% |
-| vomit | 75 | 0.05% |
-| out-of-breath | 50 | 0.025% |
-| decreased-apetite | 50 | 0.05% |
 | iron-poke | 100 | 0.005% |
+| jitters | 80 | 100% |
+| jumping | 100 | 0.25% |
+| out-of-breath | 50 | 0.025% |
+| paranoia | 50 | 0.25% |
+| seizure | 25 | 0.2% |
+| sneeze | 75 | 0.05% |
+| sudden-death | 90 | 0.005% | 
+| vomit | 75 | 0.05% |
 
 # Creating a custom effect
 
