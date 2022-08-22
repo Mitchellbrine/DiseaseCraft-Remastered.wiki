@@ -16,7 +16,7 @@ This is the classic 8 (+1) pack of diseases as packaged with the mod, containing
 | ![diseasecraft:broken_bone](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/blob/images/broken_bone.png) | ```diseasecraft:rabies``` | 600-1200 seconds | `hydrophobia`, `jitters`, `paranoia`, `sudden-death` | 
 | ![diseasecraft:virus_yellow](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/blob/images/virus_yellow.png) | ```diseasecraft:rsv``` | 300-1200 seconds | `sneeze`, `cough`, `out-of-breath`, `decreased-apetite`, `particulate-transmission`, `develop-pneumonia` | 
 | ![diseasecraft:broken_sword](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/blob/images/broken_sword.png) | ```diseasecraft:broken_sword``` | 150-600 seconds | `fatigue`, `iron-poke` | 
-
+| ![diseasecraft:yellow_mosquito](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/blob/images/yellow_mosquito.png) | ```diseasecraft:yellow_fever``` | 300-600 seconds | `fatigue`, `seizure`, `crazed-look`, `famished`, `sudden-death` | 
 
 # Creating a new disease
 
