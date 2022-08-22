@@ -12,6 +12,9 @@ Here at the DiseaseCraft wiki, you'll get more information about the different m
 
 ### [Diseases](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/wiki/Diseases)
 
+- [List of Diseases](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/wiki/Diseases#list-of-diseases)
+- [Creating Your Own Diseases](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/wiki/Diseases#creating-a-new-disease)
+
 ### [Effects](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/wiki/Effects)
 
 - [Core Effects](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/wiki/Effects#core-effects)
