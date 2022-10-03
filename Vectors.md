@@ -16,6 +16,9 @@ World vectors are vectors that occur when a player interacts with the world pass
 | is_wet        |            _no parameters required_              | |
 | lightning     |            _no parameters required_              | |
 | dim_enter     | [Dimension](https://minecraft.fandom.com/wiki/Java_Edition_data_values#Dimensions) | |
+| stat | [Statistic](https://minecraft.fandom.com/wiki/Statistics) and value (Integer) | ```Make value negative to calculate less than (<) and remember to separate parameters with semicolon ';'``` |
+| time_since_rest | Number of ticks (1 tick = 1/20th of a second) | A statistic vector that specifically targets time since sleeping |
+| time_since_death | Number of ticks (1 tick = 1/20th of a second) | A statistic vector that specifically targets time since last death, can be targeted for old age. |
 
 ## Entity Vectors
 
