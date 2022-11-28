@@ -7,7 +7,7 @@ The following are lists of diseases as they can be found in initial json packs, 
 This is the classic 8 (+1) pack of diseases as packaged with the mod, containing a wide variety of effects that can be found in-game. Vectors are not listed, as of yet.
 
 | Icon |        ID        | Duration Range | Duration (min) | Effects |
-| ---- | ---------------- | -------------- | |------- |
+| ---- | ---------------- | -------------- | -------------- | ------- |
 | ![diseasecraft:filling_lung](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/blob/images/filling_lung.png) | ```diseasecraft:bronchitis``` | 60-240 seconds | 1-4 min |  `cough`, `seizure`, `particulate-transmission` | 
 | ![diseasecraft:snowflake](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/blob/images/snowflake.png) | ```diseasecraft:cold``` | 30-120 seconds | 0.5-2 min |  `sneeze`, `cough`, `fatigue`, `particulate-transmission`, `develop-pneumonia` |
 | ![diseasecraft:virus_blue](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/blob/images/virus_blue.png) | ```diseasecraft:flu``` | 600-1200 seconds | 10-20 min |  `sneeze`, `cough`, `fatigue`, `vomit`, `develop-pneumonia` | 
