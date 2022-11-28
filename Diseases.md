@@ -6,17 +6,17 @@ The following are lists of diseases as they can be found in initial json packs, 
 
 This is the classic 8 (+1) pack of diseases as packaged with the mod, containing a wide variety of effects that can be found in-game. Vectors are not listed, as of yet.
 
-| Icon |        ID        | Duration Range | Effects |
-| ---- | ---------------- | -------------- | ------- |
-| ![diseasecraft:filling_lung](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/blob/images/filling_lung.png) | ```diseasecraft:bronchitis``` | 60-240 seconds | `cough`, `seizure`, `particulate-transmission` | 
-| ![diseasecraft:snowflake](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/blob/images/snowflake.png) | ```diseasecraft:cold``` | 30-120 seconds | `sneeze`, `cough`, `fatigue`, `particulate-transmission`, `develop-pneumonia` |
-| ![diseasecraft:virus_blue](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/blob/images/virus_blue.png) | ```diseasecraft:flu``` | 600-1200 seconds | `sneeze`, `cough`, `fatigue`, `vomit`, `develop-pneumonia` | 
-| ![diseasecraft:green_mosquito](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/blob/images/green_mosquito.png) | ```diseasecraft:malaria``` | 300-600 seconds | `fatigue`, `insomnia`, `crazed-look`, `sudden-death` | 
-| ![diseasecraft:full_lung](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/blob/images/full_lung.png) | ```diseasecraft:pneumonia``` | 120-250 seconds | `bad-cough`, `sudden-death` | 
-| ![diseasecraft:broken_bone](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/blob/images/broken_bone.png) | ```diseasecraft:rabies``` | 600-1200 seconds | `hydrophobia`, `jitters`, `paranoia`, `sudden-death` | 
-| ![diseasecraft:virus_yellow](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/blob/images/virus_yellow.png) | ```diseasecraft:rsv``` | 300-1200 seconds | `sneeze`, `cough`, `out-of-breath`, `decreased-apetite`, `particulate-transmission`, `develop-pneumonia` | 
-| ![diseasecraft:broken_sword](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/blob/images/broken_sword.png) | ```diseasecraft:broken_sword``` | 150-600 seconds | `fatigue`, `iron-poke` | 
-| ![diseasecraft:yellow_mosquito](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/blob/images/yellow_mosquito.png) | ```diseasecraft:yellow_fever``` | 300-600 seconds | `fatigue`, `seizure`, `crazed-look`, `famished`, `sudden-death` | 
+| Icon |        ID        | Duration Range | Duration (min) | Effects |
+| ---- | ---------------- | -------------- | |------- |
+| ![diseasecraft:filling_lung](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/blob/images/filling_lung.png) | ```diseasecraft:bronchitis``` | 60-240 seconds | 1-4 min |  `cough`, `seizure`, `particulate-transmission` | 
+| ![diseasecraft:snowflake](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/blob/images/snowflake.png) | ```diseasecraft:cold``` | 30-120 seconds | 0.5-2 min |  `sneeze`, `cough`, `fatigue`, `particulate-transmission`, `develop-pneumonia` |
+| ![diseasecraft:virus_blue](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/blob/images/virus_blue.png) | ```diseasecraft:flu``` | 600-1200 seconds | 10-20 min |  `sneeze`, `cough`, `fatigue`, `vomit`, `develop-pneumonia` | 
+| ![diseasecraft:green_mosquito](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/blob/images/green_mosquito.png) | ```diseasecraft:malaria``` | 300-600 seconds | 5-10 min | `fatigue`, `insomnia`, `crazed-look`, `sudden-death` | 
+| ![diseasecraft:full_lung](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/blob/images/full_lung.png) | ```diseasecraft:pneumonia``` | 120-250 seconds | 2-4.17 min |  `bad-cough`, `sudden-death` | 
+| ![diseasecraft:broken_bone](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/blob/images/broken_bone.png) | ```diseasecraft:rabies``` | 600-1200 seconds | 10-20 min |  `hydrophobia`, `jitters`, `paranoia`, `sudden-death` | 
+| ![diseasecraft:virus_yellow](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/blob/images/virus_yellow.png) | ```diseasecraft:rsv``` | 300-1200 seconds | 5-20 min | `sneeze`, `cough`, `out-of-breath`, `decreased-apetite`, `particulate-transmission`, `develop-pneumonia` | 
+| ![diseasecraft:broken_sword](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/blob/images/broken_sword.png) | ```diseasecraft:broken_sword``` | 150-600 seconds | 2.5-10 min |  `fatigue`, `iron-poke` | 
+| ![diseasecraft:yellow_mosquito](https://github.com/Mitchellbrine/DiseaseCraft-Remastered/blob/images/yellow_mosquito.png) | ```diseasecraft:yellow_fever``` | 300-600 seconds | 5-10 min | `fatigue`, `seizure`, `crazed-look`, `famished`, `sudden-death` | 
 
 # Creating a new disease
 
